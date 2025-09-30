@@ -1,0 +1,12 @@
+{
+  "name": "task_1",
+  "version": "1.0.0",
+  "description": "* Make sure that you have **vs code** installed.\r * Make sure that you have **node** installed.\r * Make sure that you have **Postman** installed.\r * Make sure that you have **Git** installed",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
